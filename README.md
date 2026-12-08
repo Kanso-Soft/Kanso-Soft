@@ -1,29 +1,27 @@
 # Kanso-Soft
 
-I build Windows desktop tools in Rust and Tauri, with a focus on diagnosing input, processes, networking, and audio.
+I build Windows desktop tools for problems I run into while using Windows. These are solo projects, with occasional fixes from friends.
 
-## Open source
+## Try the apps
 
-| Project | What you can try |
+| Project | What it does |
 | --- | --- |
+| [Wavedrift](https://github.com/Kanso-Soft/Wavedrift-Desktop) | Browse a local music library with a live waveform and spectrum, apply headphone EQ, or jump into the video gallery. |
 | [OmniDesk](https://github.com/Kanso-Soft/OmniDesk) | Open a separate Win32 desktop, switch back, and see how the app manages its child processes. |
 | [Input Diagnostics Pro](https://github.com/Kanso-Soft/Input-Diagnostics-Pro) | Check whether a keyboard or mouse is producing duplicate or unexpected events. |
 | [ChessSNN](https://github.com/Kanso-Soft/ChessSNN) | Run an experimental chess engine with a spiking neural network and inspect position analysis. |
+| [NTE Console Builder](https://github.com/Kanso-Soft/NTE-Console-Builder) | Mark the usable cells on a board, select the modules you have and let the solver search for valid layouts. |
 
-## Windows engineering projects
-
-### Wavedrift
-
-An audio player built around WASAPI, with a Rust playback engine and a Tauri interface. The engine handles audio handoff, DSP, and a separate video playback path. I worked on keeping playback responsive while the app updates library data and switches output devices.
+## Other Windows projects
 
 ### NetVanguard
 
-A Windows firewall and network diagnostic tool. The backend applies Windows Filtering Platform rules, collects process and network events, and presents them by application in the desktop UI. The engineering challenge is keeping the event stream useful under load and giving long-running monitoring work a clear lifecycle.
+A Windows firewall and network diagnostic tool. It ties Windows Filtering Platform events to processes so you can see which app is making connections and review its rules in the same window.
 
 ### WinZen
 
-A Windows system utility with an AI workspace that supports Gemini, OpenAI-compatible Chat Completions, and Anthropic-compatible Messages. The implementation separates credentials by endpoint, tests whether a model can return a usable response, and requests confirmation for supported system actions.
+A Windows system utility that groups memory and power monitoring, recovery tools, and settings profiles in one window. Its AI workspace keeps credentials separate for each configured endpoint.
 
 ### Lutora
 
-A display calibration project with ICC profile parsing and generation, per-monitor 16-bit gamma ramps, and an option to restore a saved ramp after an application changes it.
+A display calibrator with full-screen test patterns, per-monitor gamma controls, and ICC and CAL profile import and export.
