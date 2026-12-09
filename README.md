@@ -1,27 +1,23 @@
 # Kanso-Soft
 
-I build Windows desktop tools for problems I run into while using Windows. These are solo projects, with occasional fixes from friends.
+I build tools for the things I keep doing on Windows, from managing a large music library to finding out why a mouse double-clicks. These are solo projects, with occasional fixes from friends.
 
 ## Try the apps
 
 | Project | What it does |
 | --- | --- |
-| [Wavedrift](https://github.com/Kanso-Soft/Wavedrift-Desktop) | Browse a local music library with a live waveform and spectrum, apply headphone EQ, or jump into the video gallery. |
-| [OmniDesk](https://github.com/Kanso-Soft/OmniDesk) | Open a separate Win32 desktop, switch back, and see how the app manages its child processes. |
-| [Input Diagnostics Pro](https://github.com/Kanso-Soft/Input-Diagnostics-Pro) | Check whether a keyboard or mouse is producing duplicate or unexpected events. |
-| [ChessSNN](https://github.com/Kanso-Soft/ChessSNN) | Run an experimental chess engine with a spiking neural network and inspect position analysis. |
-| [NTE Console Builder](https://github.com/Kanso-Soft/NTE-Console-Builder) | Mark the usable cells on a board, select the modules you have and let the solver search for valid layouts. |
+| [Wavedrift](https://github.com/Kanso-Soft/Wavedrift-Desktop) | Browse a large local library with your own filter columns, tune headphones with AutoEq or VST2, and pick up unfinished videos in Cinema. |
+| [OmniDesk](https://github.com/Kanso-Soft/OmniDesk) | Open separate Win32 desktops, summon the picker by hotkey, and save an app list to relaunch a workspace later. |
+| [Input Diagnostics Pro](https://github.com/Kanso-Soft/Input-Diagnostics-Pro) | Reproduce key chatter or surprise double-clicks and inspect the timing in an exportable event log. |
+| [ChessSNN](https://github.com/Kanso-Soft/ChessSNN) | Explore chess positions with a spiking neural network, compare candidate moves with Stockfish, or run games in Arena. |
+| [NTE Console Builder](https://github.com/Kanso-Soft/NTE-Console-Builder) | Draw your console, enter the modules you own, then compare layouts that fit and copy the one you want. |
 
-## Other Windows projects
+## Other projects
 
-### NetVanguard
+**NetVanguard** connects a live socket or history entry to its executable and firewall rules. Sentinel groups process, service and startup checks in one scanner.
 
-A Windows firewall and network diagnostic tool. It ties Windows Filtering Platform events to processes so you can see which app is making connections and review its rules in the same window.
+**WinZen** combines Windows memory and power readings with recovery actions, including a shortcut for a custom set of fixes.
 
-### WinZen
+**Lutora** walks through visual gamma matching by monitor, with LCD and OLED patterns and ICC or CAL export.
 
-A Windows system utility that groups memory and power monitoring, recovery tools, and settings profiles in one window. Its AI workspace keeps credentials separate for each configured endpoint.
-
-### Lutora
-
-A display calibrator with full-screen test patterns, per-monitor gamma controls, and ICC and CAL profile import and export.
+**NTE Pull Tracker** merges history exports by account and shows character, weapon and standard pity separately, down to the order of pulls inside each ten-pull.
